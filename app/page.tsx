@@ -1,6 +1,4 @@
-
 "use client";
-
 import { useForm } from "react-hook-form";
 
 interface FormData {
@@ -54,10 +52,9 @@ export default function Home() {
         onSubmit={handleSubmit(onSubmit, onError)}
       >
 
-        {/* Name */}
+       
         <div>
           <label>Name</label>
-
           <input
             type="text"
             placeholder="Enter your name"
@@ -73,10 +70,9 @@ export default function Home() {
           )}
         </div>
 
-        {/* Email */}
+
         <div>
           <label>Email</label>
-
           <input
             type="email"
             placeholder="Enter your email"
@@ -96,10 +92,9 @@ export default function Home() {
           )}
         </div>
 
-        {/* Password */}
+        
         <div>
           <label>Password</label>
-
           <input
             type="password"
             placeholder="Enter your password"
@@ -119,10 +114,9 @@ export default function Home() {
           )}
         </div>
 
-        {/* Confirm Password */}
+       
         <div>
           <label>Confirm Password</label>
-
           <input
             type="password"
             placeholder="Confirm your password"
@@ -141,10 +135,9 @@ export default function Home() {
           )}
         </div>
 
-        {/* Gender */}
+        
         <div>
           <label>Gender</label>
-
           {(["Male", "Female", "Other"] as const).map(
             (gender) => (
               <div key={gender}>
@@ -167,10 +160,9 @@ export default function Home() {
           )}
         </div>
 
-        {/* Skills */}
+       
         <div>
           <label>Skills</label>
-
           {(
             ["HTML", "CSS", "JavaScript", "React", "Next.js"] as const
           ).map((skill) => (
@@ -195,7 +187,6 @@ export default function Home() {
 
 <div>
   <label>Country</label>
-
   <select
     {...register("country", {
       required: "Please select your country",

@@ -33,7 +33,6 @@ export default function MultiStepForm() {
 
       <form onSubmit={handleSubmit(onSubmit)}>
 
-        {/* STEP 1 */}
         {step === 1 && (
           <div>
             <h2>Personal Information</h2>
@@ -49,6 +48,7 @@ export default function MultiStepForm() {
             {errors.name && <p>{errors.name.message}</p>}
 
             <br />
+
 
             <label>Email</label>
             <input
@@ -71,7 +71,7 @@ export default function MultiStepForm() {
           </div>
         )}
 
-        {/* STEP 2 */}
+        
         {step === 2 && (
           <div>
             <h2>Additional Details</h2>
@@ -111,7 +111,7 @@ export default function MultiStepForm() {
           </div>
         )}
 
-        {/* STEP 3 */}
+      
         {step === 3 && (
           <div>
             <h2>Review & Submit</h2>
